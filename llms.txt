@@ -1,0 +1,19 @@
+# Quantum compression fluctuations
+
+Start at README.md for the operational example. Read science/README.md for the complete statement in natural logarithms and the conversion to bits. Count every run.
+
+## Proof route
+
+- science/model.md explains the uniform purified source, free forward classical record, hard quantum length, Schmidt rank and the shift encoder.
+- science/envelope.md bounds all collective codes by the depolarizing Schatten norm and identifies the common rate split.
+- science/packet.md constructs a single family of coherent encoders and controls the log moment loss as the threshold moves.
+- science/tails.md proves the positive cubic coefficient, the fixed and moving exponents and the bounds at the cube-root scale.
+
+## Study and reproduction
+
+- learning/WATROUS_BRIDGE.md connects the textbook to the model.
+- learning/MILESTONES.md follows the story in 30 steps.
+- references/RELATED_WORK.md and references/references.bib separate the imported mean benchmark and tensorization from the tail results.
+- verification/README.md explains python3 verification/run_all.py and verification/expected.json.
+
+Keep the mean, global fidelity, and probability of meeting a count target distinct. Classical information is free and there is no shared entanglement. The fixed positive scaled offset has two-sided probability bounds. Its optimal limiting function is unknown.
