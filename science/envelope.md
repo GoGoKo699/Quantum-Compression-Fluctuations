@@ -20,11 +20,10 @@ For $`s>0`$, let $`T_s=I+(e^s-1)P`$ act on matrices, where $`P(X)=\mathrm{Tr}(X)
 
 Use unnormalized Schatten norms. For $`0\le t\le1`$ set $`p=2/(1+t)`$. Hölder on the singular values gives $`\|X\|_p^2\le K^t`$. The map $`e^{-s/2}T_{s/2}`$ is depolarization with replacement probability $`1-e^{-s/2}`$. Thus [Fang, Proposition B.1, Eqs. (58)–(59)](https://arxiv.org/pdf/2610.00187v2#page=16) gives both tensorization and a one-site norm optimizer with diagonal entries proportional to $`(1,x,\ldots,x)`$, $`0\le x\le1`$. These are imported results.
 
-Consequently, since $`\ln K\le nL`$, every code satisfies
+Let $`J_s(t)`$ be twice the natural logarithm of the induced norm of $`T_{s/2}`$ from Schatten $`p`$ to Schatten $`2`$. Since $`\ln K\le nL`$, every code satisfies
 
 ```math
-\frac1n\ln\mathbb E e^{sN}\le tL+J_s(t),
-\qquad J_s(t)=\ln\|T_{s/2}\|_{p\to2}^2.
+\frac1n\ln\mathbb E e^{sN}\le tL+J_s(t).
 ```
 
 We did not diagonalize a general code. Only the one-site norm calculation has been reduced to scalars. In particular, all $`d^2-1`$ failure directions are included.
